@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.ImageClassMapper">
+    <!-- 通用查询列 -->
+    <sql id="Base_Column_List">
+        id, name, sort, create_time, update_time, is_deleted
+    </sql>
+
+    <!-- 分页查询 -->
+    <select id="selectByPage" resultType="com.jinzhu.pojo.ImageClass">
+        SELECT
+        <include refid="Base_Column_List"/>
+        FROM image_class
+        WHERE is_deleted = 0
+        ORDER BY sort ASC, create_time DESC
+        LIMIT #{offset}, #{pageSize}
+    </select>
+
+    <!-- 新增 -->
+    <insert id="insert" parameterType="com.jinzhu.pojo.ImageClass" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO image_class (name, sort, create_time, update_time, is_deleted)
+        VALUES (#{name}, #{sort}, NOW(), NOW(), 0)
+    </insert>
+
+    <!-- 更新 -->
+    <update id="updateById" parameterType="com.jinzhu.pojo.ImageClass">
+        UPDATE image_class
+        SET
+        name = #{name},
+        sort = #{sort},
+        update_time = NOW()
+        WHERE id = #{id} AND is_deleted = 0
+    </update>
+
+    <!-- 逻辑删除 -->
+    <update id="deleteById">
+        UPDATE image_class
+        SET is_deleted = 1, update_time = NOW()
+        WHERE id = #{id} AND is_deleted = 0
+    </update>
+
+    <!-- 根据ID查询 -->
+    <select id="selectById" resultType="com.jinzhu.pojo.ImageClass">
+        SELECT
+        <include refid="Base_Column_List"/>
+        FROM image_class
+        WHERE id = #{id} AND is_deleted = 0
+    </select>
+</mapper>

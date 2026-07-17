@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.UserLevelMapper">
+    <!-- 通用查询列 -->
+    <sql id="Base_Column_List">
+        id, name, status, rules, create_time, update_time
+    </sql>
+
+    <!-- 按偏移量分页查询 -->
+    <select id="selectPageByOffset" resultType="com.jinzhu.pojo.UserLevel">
+        SELECT
+        <include refid="Base_Column_List"/>
+        FROM user_level
+        ORDER BY create_time DESC
+        LIMIT #{offset}, #{size}
+    </select>
+
+    <!-- 新增 -->
+    <insert id="insert" parameterType="com.jinzhu.pojo.UserLevel">
+        INSERT INTO user_level (name, status, rules)
+        VALUES (#{name}, #{status}, #{rules})
+    </insert>
+
+    <!-- 修改 -->
+    <update id="updateById" parameterType="com.jinzhu.pojo.UserLevel">
+        UPDATE user_level
+        <set>
+            <if test="name != null">name = #{name},</if>
+            <if test="status != null">status = #{status},</if>
+            <if test="rules != null">rules = #{rules},</if>
+            update_time = NOW()
+        </set>
+        WHERE id = #{id}
+    </update>
+
+    <!-- 删除 -->
+    <delete id="deleteById" parameterType="java.lang.Long">
+        DELETE FROM user_level WHERE id = #{id}
+    </delete>
+</mapper>

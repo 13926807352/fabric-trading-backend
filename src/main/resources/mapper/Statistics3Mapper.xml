@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.Statistics3Mapper">
+    <select id="selectStatistics3ByType" resultType="com.jinzhu.pojo.Statistics3">
+        <choose>
+            <!-- 按时间范围统计（近24小时、近1周、近一个月） -->
+            <when test="type == '近1周' or type == '近一个月' or type == '近24小时'">
+                SELECT
+                    DATE_FORMAT(create_time, '%Y-%m-%d') AS dimension,
+                    COUNT(*) AS value,
+                    ROUND(COUNT(*) * 100.0 / (SELECT COUNT(*) FROM sys_order), 2) AS proportion
+                FROM sys_order
+                WHERE 1=1
+                <choose>
+                    <when test="type == '近1周'">
+                        AND create_time >= (SELECT MAX(create_time) FROM sys_order) - INTERVAL 7 DAY
+                    </when>
+                    <when test="type == '近一个月'">
+                        AND create_time >= (SELECT MAX(create_time) FROM sys_order) - INTERVAL 30 DAY
+                    </when>
+                    <when test="type == '近24小时'">
+                        AND create_time >= (SELECT MAX(create_time) FROM sys_order) - INTERVAL 24 HOUR
+                    </when>
+                </choose>
+                GROUP BY DATE_FORMAT(create_time, '%Y-%m-%d')
+                ORDER BY dimension ASC
+            </when>
+
+            <!-- 按订单状态统计 -->
+            <when test="type == '订单状态'">
+                SELECT
+                    CASE status
+                        WHEN 0 THEN '待付款'
+                        WHEN 1 THEN '待发货'
+                        WHEN 2 THEN '已发货'
+                        WHEN 3 THEN '已完成'
+                        WHEN 4 THEN '已取消'
+                        ELSE '未知'
+                    END AS dimension,
+                    COUNT(*) AS value,
+                    ROUND(COUNT(*) * 100.0 / (SELECT COUNT(*) FROM sys_order), 2) AS proportion
+                FROM sys_order
+                GROUP BY status
+                ORDER BY value DESC
+            </when>
+
+            <!-- 按支付状态统计 -->
+            <otherwise>
+                SELECT
+                    CASE
+                        WHEN pay_amount > 0 THEN '已支付'
+                        ELSE '未支付'
+                    END AS dimension,
+                    COUNT(*) AS value,
+                    ROUND(COUNT(*) * 100.0 / (SELECT COUNT(*) FROM sys_order), 2) AS proportion
+                FROM sys_order
+                GROUP BY CASE WHEN pay_amount > 0 THEN '已支付' ELSE '未支付' END
+                ORDER BY value DESC
+            </otherwise>
+        </choose>
+    </select>
+</mapper>

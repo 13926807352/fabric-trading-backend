@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.NoticeMapper">
+    <!-- 通用查询列 -->
+    <sql id="Base_Column_List">
+        id, title, content, create_time, update_time, status, admin_id
+    </sql>
+
+    <!-- 分页查询通知 -->
+    <select id="selectNoticeList" resultType="com.jinzhu.pojo.Notice">
+        SELECT
+        <include refid="Base_Column_List"/>
+        FROM notice
+        ORDER BY create_time DESC
+        LIMIT #{pageSize} OFFSET (#{page} - 1) * #{pageSize}
+    </select>
+
+    <!-- 新增通知 -->
+    <insert id="insertNotice" parameterType="com.jinzhu.pojo.Notice" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO notice (title, content, status, admin_id)
+        VALUES (#{title}, #{content}, #{status}, #{adminId})
+    </insert>
+
+    <!-- 修改通知 -->
+    <update id="updateNotice" parameterType="com.jinzhu.pojo.Notice">
+        UPDATE notice
+        SET
+        title = #{title},
+        content = #{content},
+        status = #{status},
+        admin_id = #{adminId}
+        WHERE id = #{id}
+    </update>
+
+    <!-- 删除通知 -->
+    <delete id="deleteNotice">
+        DELETE FROM notice WHERE id = #{id}
+    </delete>
+</mapper>

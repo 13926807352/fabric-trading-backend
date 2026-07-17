@@ -1,0 +1,480 @@
+2026-01-21 11:06:45.679 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%' and smbms_user.userRole = ?
+2026-01-21 11:06:45.697 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-21 11:06:45.713 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-21 11:06:45.718 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%' and smbms_user.userRole = ? limit ?,?
+2026-01-21 11:06:45.719 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-21 11:06:45.736 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 2
+2026-01-21 11:06:55.250 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%' and smbms_user.userRole = ?
+2026-01-21 11:06:55.250 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-21 11:06:55.251 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-21 11:06:55.252 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%' and smbms_user.userRole = ? limit ?,?
+2026-01-21 11:06:55.252 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-21 11:06:55.255 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 2
+2026-01-21 11:10:23.585 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%' and smbms_user.userRole = ?
+2026-01-21 11:10:23.604 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-21 11:10:23.633 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-21 11:10:23.636 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%' and smbms_user.userRole = ? limit ?,?
+2026-01-21 11:10:23.637 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-21 11:10:23.640 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 2
+2026-01-21 11:10:52.484 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%' and smbms_user.userRole = ?
+2026-01-21 11:10:52.485 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-21 11:10:52.486 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-21 11:10:52.487 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%' and smbms_user.userRole = ? limit ?,?
+2026-01-21 11:10:52.487 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-21 11:10:52.490 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 2
+2026-01-21 13:46:16.975 [main] DEBUG c.j.d.UserMapper.selectUserListByPageHelper_COUNT - ==>  Preparing: SELECT count(0) FROM smbms_user LEFT JOIN smbms_role ON smbms_user.userRole = smbms_role.id
+2026-01-21 13:46:16.998 [main] DEBUG c.j.d.UserMapper.selectUserListByPageHelper_COUNT - ==> Parameters: 
+2026-01-21 13:46:17.019 [main] DEBUG c.j.d.UserMapper.selectUserListByPageHelper_COUNT - <==      Total: 1
+2026-01-21 13:46:17.024 [main] DEBUG c.jinzhu.dao.UserMapper.selectUserListByPageHelper - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id LIMIT ?
+2026-01-21 13:46:17.025 [main] DEBUG c.jinzhu.dao.UserMapper.selectUserListByPageHelper - ==> Parameters: 5(Integer)
+2026-01-21 13:46:17.063 [main] DEBUG c.jinzhu.dao.UserMapper.selectUserListByPageHelper - <==      Total: 5
+2026-01-21 13:47:13.046 [main] DEBUG c.j.d.UserMapper.selectUserListByPageHelper_COUNT - ==>  Preparing: SELECT count(0) FROM smbms_user LEFT JOIN smbms_role ON smbms_user.userRole = smbms_role.id
+2026-01-21 13:47:13.072 [main] DEBUG c.j.d.UserMapper.selectUserListByPageHelper_COUNT - ==> Parameters: 
+2026-01-21 13:47:13.248 [main] DEBUG c.j.d.UserMapper.selectUserListByPageHelper_COUNT - <==      Total: 1
+2026-01-21 13:47:13.253 [main] DEBUG c.jinzhu.dao.UserMapper.selectUserListByPageHelper - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id LIMIT ?
+2026-01-21 13:47:13.254 [main] DEBUG c.jinzhu.dao.UserMapper.selectUserListByPageHelper - ==> Parameters: 5(Integer)
+2026-01-21 13:47:13.262 [main] DEBUG c.jinzhu.dao.UserMapper.selectUserListByPageHelper - <==      Total: 5
+2026-01-21 13:49:17.277 [main] DEBUG c.j.d.UserMapper.selectUserListByPageHelper_COUNT - ==>  Preparing: SELECT count(0) FROM smbms_user LEFT JOIN smbms_role ON smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-21 13:49:17.306 [main] DEBUG c.j.d.UserMapper.selectUserListByPageHelper_COUNT - ==> Parameters: 1(Integer)
+2026-01-21 13:49:17.333 [main] DEBUG c.j.d.UserMapper.selectUserListByPageHelper_COUNT - <==      Total: 1
+2026-01-21 13:49:17.340 [main] DEBUG c.jinzhu.dao.UserMapper.selectUserListByPageHelper - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? LIMIT ?, ?
+2026-01-21 13:49:17.341 [main] DEBUG c.jinzhu.dao.UserMapper.selectUserListByPageHelper - ==> Parameters: 1(Integer), 5(Long), 5(Integer)
+2026-01-21 13:49:17.347 [main] DEBUG c.jinzhu.dao.UserMapper.selectUserListByPageHelper - <==      Total: 5
+2026-01-23 10:58:10.547 [main] DEBUG com.jinzhu.dao.UserMapper.insert - ==>  Preparing: INSERT INTO smbms_user( userCode, userName, userPassword, gender, birthday, phone, address, userRole, createdBy, creationDate, idpicPath, workpicPath ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ?, ?, now(), ?, ? )
+2026-01-23 10:58:10.590 [main] DEBUG com.jinzhu.dao.UserMapper.insert - ==> Parameters: query_test(String), 查询测试用户(String), 123456(String), null, null, null, null, 2(Long), null, null, null
+2026-01-23 10:58:10.922 [main] DEBUG com.jinzhu.dao.UserMapper.insert - <==    Updates: 1
+2026-01-23 10:58:10.943 [main] DEBUG com.jinzhu.dao.UserMapper.selectByPrimaryKey - ==>  Preparing: SELECT smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId FROM smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.id = ?
+2026-01-23 10:58:10.944 [main] DEBUG com.jinzhu.dao.UserMapper.selectByPrimaryKey - ==> Parameters: 148(Integer)
+2026-01-23 10:58:11.136 [main] DEBUG com.jinzhu.dao.UserMapper.selectByPrimaryKey - <==      Total: 1
+2026-01-23 11:06:07.338 [main] DEBUG com.jinzhu.dao.UserMapper.insert - ==>  Preparing: INSERT INTO smbms_user( userCode, userName, userPassword, gender, birthday, phone, address, userRole, createdBy, creationDate, idpicPath, workpicPath ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ?, ?, now(), ?, ? )
+2026-01-23 11:06:07.398 [main] DEBUG com.jinzhu.dao.UserMapper.insert - ==> Parameters: query_test(String), 查询测试用户(String), 123456(String), null, null, null, null, 2(Long), null, null, null
+2026-01-23 11:06:07.445 [main] DEBUG com.jinzhu.dao.UserMapper.insert - <==    Updates: 1
+2026-01-23 11:06:07.474 [main] DEBUG com.jinzhu.dao.UserMapper.selectByPrimaryKey - ==>  Preparing: SELECT smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId FROM smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.id = ?
+2026-01-23 11:06:07.475 [main] DEBUG com.jinzhu.dao.UserMapper.selectByPrimaryKey - ==> Parameters: 149(Integer)
+2026-01-23 11:06:07.518 [main] DEBUG com.jinzhu.dao.UserMapper.selectByPrimaryKey - <==      Total: 1
+2026-01-23 11:08:31.256 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-23 11:08:31.284 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-23 11:08:31.332 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-23 11:08:31.337 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-23 11:08:31.338 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-23 11:08:31.357 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-23 11:08:31.364 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%'
+2026-01-23 11:08:31.386 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-23 11:08:31.420 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-23 11:08:31.421 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%' limit ?,?
+2026-01-23 11:08:31.421 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-23 11:08:31.423 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 2
+2026-01-23 11:08:31.425 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%' and smbms_user.userRole = ?
+2026-01-23 11:08:31.425 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-23 11:08:31.426 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-23 11:08:31.427 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%sun%' and smbms_user.userRole = ? limit ?,?
+2026-01-23 11:08:31.428 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-23 11:08:31.431 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 2
+2026-01-23 11:13:08.622 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-23 11:13:08.648 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-23 11:13:08.684 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-23 11:13:08.690 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-23 11:13:08.691 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-23 11:13:08.695 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 11:28:38.975 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%%' and smbms_user.userRole = ?
+2026-01-27 11:28:39.161 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 0(Integer)
+2026-01-27 11:28:41.312 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 11:28:41.374 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%%' and smbms_user.userRole = ? limit ?,?
+2026-01-27 11:28:41.375 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 0(Integer), 5(Integer)
+2026-01-27 11:28:41.452 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 0
+2026-01-27 11:29:10.152 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 11:29:10.178 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 11:29:10.568 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 11:29:10.572 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 11:29:10.573 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 11:29:10.857 [main] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 12:00:54.353 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 12:00:54.375 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 12:00:54.394 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 12:00:54.397 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 12:00:54.398 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 12:00:54.419 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 12:06:38.869 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 12:06:38.886 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 12:06:38.903 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 12:06:38.907 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 12:06:38.909 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 12:06:38.915 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 12:07:23.918 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 12:07:23.918 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 12:07:23.950 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 12:07:23.950 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 12:07:23.951 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 12:07:23.977 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 12:13:30.014 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 12:13:30.014 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 12:13:30.016 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 12:13:30.017 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 12:13:30.017 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 12:13:30.040 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 12:14:28.140 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 12:14:28.141 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 12:14:28.142 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 12:14:28.143 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 12:14:28.144 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 12:14:28.158 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 12:16:01.828 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 12:16:01.829 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 12:16:01.830 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 12:16:01.831 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 12:16:01.831 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 12:16:01.834 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 12:16:15.748 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 12:16:15.748 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 12:16:15.749 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 12:16:15.750 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 12:16:15.751 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 12:16:15.754 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 12:17:53.689 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 12:17:53.689 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 12:17:53.691 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 12:17:53.691 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 12:17:53.692 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 12:17:53.694 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 12:18:34.732 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 12:18:34.732 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 12:18:34.767 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 12:18:34.768 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 12:18:34.769 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 12:18:34.775 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 12:19:43.181 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 12:19:43.181 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 12:19:43.183 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 12:19:43.184 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 12:19:43.184 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 12:19:43.186 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:36:56.883 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:36:56.884 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:36:56.885 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:36:56.886 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:36:56.887 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 13:36:56.890 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:39:59.036 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:39:59.036 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:39:59.037 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:39:59.039 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:39:59.039 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 13:39:59.042 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:43.598 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:43.598 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:43.600 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:43.600 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:43.601 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 13:41:43.604 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:44.564 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:44.564 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:44.565 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:44.565 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:44.566 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 5(Integer), 5(Integer)
+2026-01-27 13:41:44.568 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:45.747 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:45.747 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:45.748 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:45.749 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:45.749 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 10(Integer), 5(Integer)
+2026-01-27 13:41:45.751 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:46.794 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:46.794 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:46.795 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:46.796 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:46.796 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 15(Integer), 5(Integer)
+2026-01-27 13:41:46.798 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:47.748 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:47.748 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:47.749 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:47.750 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:47.750 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 20(Integer), 5(Integer)
+2026-01-27 13:41:47.767 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:48.443 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:48.443 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:48.444 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:48.444 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:48.445 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 25(Integer), 5(Integer)
+2026-01-27 13:41:48.447 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:49.181 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:49.181 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:49.182 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:49.183 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:49.183 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 30(Integer), 5(Integer)
+2026-01-27 13:41:49.185 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:50.019 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:50.019 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:50.038 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:50.038 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:50.039 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 35(Integer), 5(Integer)
+2026-01-27 13:41:50.041 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 3
+2026-01-27 13:41:52.651 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:52.651 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:52.653 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:52.653 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:52.653 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 30(Integer), 5(Integer)
+2026-01-27 13:41:52.655 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:53.739 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:53.739 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:53.740 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:53.741 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:53.741 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 25(Integer), 5(Integer)
+2026-01-27 13:41:53.743 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:54.307 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:54.308 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:54.309 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:54.309 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:54.310 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 20(Integer), 5(Integer)
+2026-01-27 13:41:54.312 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:54.729 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:54.730 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:54.731 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:54.731 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:54.731 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 15(Integer), 5(Integer)
+2026-01-27 13:41:54.733 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:54.971 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:54.972 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:54.973 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:54.974 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:54.974 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 10(Integer), 5(Integer)
+2026-01-27 13:41:54.976 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:55.201 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:55.201 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:55.202 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:55.203 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:55.203 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 5(Integer), 5(Integer)
+2026-01-27 13:41:55.205 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:55.415 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:55.415 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:55.416 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:55.417 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:55.417 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 13:41:55.419 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:56.427 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:56.428 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:56.429 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:56.429 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:56.430 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 13:41:56.431 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:41:57.804 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:57.804 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:57.805 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:57.805 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:57.806 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 35(Integer), 5(Integer)
+2026-01-27 13:41:57.807 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 3
+2026-01-27 13:41:58.891 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:41:58.891 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:41:58.892 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:41:58.893 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:41:58.893 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 13:41:58.894 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:45:25.162 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:45:25.162 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:45:25.163 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:45:25.164 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:45:25.164 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 13:45:25.166 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:45:28.231 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%he%'
+2026-01-27 13:45:28.232 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:45:28.265 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:45:28.266 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%he%' limit ?,?
+2026-01-27 13:45:28.266 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 13:45:28.267 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 3
+2026-01-27 13:45:38.566 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%he%'
+2026-01-27 13:45:38.566 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:45:38.567 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:45:38.568 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE userCode like '%he%' limit ?,?
+2026-01-27 13:45:38.568 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 13:45:38.569 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 3
+2026-01-27 13:45:43.572 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:45:43.573 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 1(Integer)
+2026-01-27 13:45:43.574 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:45:43.574 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:45:43.575 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 1(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:45:43.576 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:45:47.180 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:45:47.181 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 2(Integer)
+2026-01-27 13:45:47.200 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:45:47.201 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:45:47.201 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 2(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:45:47.202 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:45:49.700 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:45:49.700 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:45:49.701 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:45:49.701 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:45:49.702 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:45:49.703 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:45:56.101 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:45:56.101 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 1(Integer)
+2026-01-27 13:45:56.102 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:45:56.102 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:45:56.103 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 1(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:45:56.104 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:45:56.779 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:45:56.780 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 1(Integer)
+2026-01-27 13:45:56.780 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:45:56.781 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:45:56.781 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 1(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:45:56.783 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:06.269 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:06.269 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 1(Integer)
+2026-01-27 13:46:06.270 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:06.271 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:06.271 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 1(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:46:06.272 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:08.324 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:08.325 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 2(Integer)
+2026-01-27 13:46:08.325 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:08.326 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:08.326 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 2(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:46:08.327 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:10.837 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:10.838 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:46:10.839 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:10.839 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:10.839 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:46:10.956 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:27.047 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:46:27.047 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:46:27.048 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:27.049 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:46:27.049 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 13:46:27.051 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:28.389 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:28.389 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 2(Integer)
+2026-01-27 13:46:28.389 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:28.389 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:28.390 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 2(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:46:28.391 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:31.349 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:31.349 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 1(Integer)
+2026-01-27 13:46:31.350 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:31.351 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:31.351 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 1(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:46:31.352 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:33.446 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:33.446 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:46:33.447 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:33.447 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:33.448 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:46:33.449 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:38.004 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:38.004 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:46:38.064 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:38.065 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:38.066 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 5(Integer), 5(Integer)
+2026-01-27 13:46:38.068 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:39.037 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:39.038 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:46:39.038 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:39.043 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:39.043 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 10(Integer), 5(Integer)
+2026-01-27 13:46:39.046 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 2
+2026-01-27 13:46:40.860 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:40.860 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:46:40.861 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:40.862 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:40.862 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 5(Integer), 5(Integer)
+2026-01-27 13:46:40.863 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:41.676 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:41.676 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:46:41.677 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:41.678 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:41.679 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:46:41.680 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:42.365 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:42.365 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:46:42.365 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:42.366 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:42.366 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:46:42.368 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:46:43.165 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:43.165 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:46:43.167 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:43.168 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:43.168 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 10(Integer), 5(Integer)
+2026-01-27 13:46:43.169 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 2
+2026-01-27 13:46:50.253 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:46:50.253 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:46:50.254 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:46:50.254 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:46:50.254 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:46:50.255 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:49:14.937 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:49:14.937 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:49:14.939 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:49:14.940 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:49:14.940 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 5(Integer), 5(Integer)
+2026-01-27 13:49:14.942 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:49:15.758 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:49:15.758 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:49:15.759 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:49:15.759 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:49:15.760 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:49:15.761 [http-nio-8080-exec-2] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:49:16.245 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:49:16.245 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:49:16.246 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:49:16.246 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:49:16.246 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 5(Integer), 5(Integer)
+2026-01-27 13:49:16.247 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:49:16.622 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:49:16.622 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:49:16.623 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:49:16.623 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:49:16.623 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 10(Integer), 5(Integer)
+2026-01-27 13:49:16.624 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 2
+2026-01-27 13:49:17.726 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:49:17.726 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:49:17.726 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:49:17.727 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:49:17.727 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:49:17.729 [http-nio-8080-exec-5] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:49:19.830 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:49:19.830 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:49:19.831 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:49:19.831 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:49:19.831 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 5(Integer), 5(Integer)
+2026-01-27 13:49:19.832 [http-nio-8080-exec-6] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:49:20.535 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:49:20.535 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:49:20.536 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:49:20.536 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:49:20.536 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:49:20.537 [http-nio-8080-exec-7] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:49:21.109 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:49:21.109 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:49:21.110 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:49:21.110 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:49:21.111 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 0(Integer), 5(Integer)
+2026-01-27 13:49:21.113 [http-nio-8080-exec-8] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:49:22.589 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:49:22.589 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:49:22.590 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:49:22.590 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:49:22.590 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 5(Integer), 5(Integer)
+2026-01-27 13:49:22.592 [http-nio-8080-exec-9] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:49:22.878 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ?
+2026-01-27 13:49:22.878 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 3(Integer)
+2026-01-27 13:49:22.879 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:49:22.879 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id WHERE smbms_user.userRole = ? limit ?,?
+2026-01-27 13:49:22.879 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 3(Integer), 10(Integer), 5(Integer)
+2026-01-27 13:49:22.880 [http-nio-8080-exec-10] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 2
+2026-01-27 13:49:33.198 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:49:33.198 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:49:33.199 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:49:33.199 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:49:33.200 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 0(Integer), 5(Integer)
+2026-01-27 13:49:33.201 [http-nio-8080-exec-1] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:58:00.103 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:58:00.103 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:58:00.104 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:58:00.104 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:58:00.104 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 5(Integer), 5(Integer)
+2026-01-27 13:58:00.105 [http-nio-8080-exec-3] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5
+2026-01-27 13:58:00.363 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==>  Preparing: select count(1) from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id
+2026-01-27 13:58:00.363 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - ==> Parameters: 
+2026-01-27 13:58:00.364 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserCount - <==      Total: 1
+2026-01-27 13:58:00.365 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==>  Preparing: select smbms_user.id, userCode, userName, userPassword, gender, birthday, phone, address, userRole, smbms_user.createdBy, smbms_user.creationDate, smbms_user.modifyBy, smbms_user.modifyDate, idpicPath, workpicPath, roleName, roleCode, smbms_role.id as roleId from smbms_user left join smbms_role on smbms_user.userRole = smbms_role.id limit ?,?
+2026-01-27 13:58:00.365 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - ==> Parameters: 10(Integer), 5(Integer)
+2026-01-27 13:58:00.367 [http-nio-8080-exec-4] DEBUG com.jinzhu.dao.UserMapper.selectUserListByPage - <==      Total: 5

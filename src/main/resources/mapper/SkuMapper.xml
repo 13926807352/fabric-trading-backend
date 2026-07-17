@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.SkuMapper">
+
+    <!-- 通用查询列 -->
+    <sql id="Base_Column_List">
+        id, goods_id, sku_name, sku_price, stock, status, create_time, update_time
+    </sql>
+
+    <!-- 分页查询规格列表 -->
+    <select id="selectSkuPage" resultType="com.jinzhu.pojo.Sku">
+        SELECT
+        <include refid="Base_Column_List"/>
+        FROM skus
+        ORDER BY create_time DESC
+    </select>
+
+    <!-- 批量删除规格 -->
+    <delete id="deleteBatchIds">
+        DELETE FROM skus WHERE id IN
+        <foreach collection="ids" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </delete>
+
+</mapper>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.GoodsBannerMapper">
+
+    <!-- 分页查询商品轮播图 -->
+    <select id="selectGoodsBannerPage" resultType="com.jinzhu.pojo.GoodsBanner">
+        SELECT id, goods_id, img_url, sort, create_time
+        FROM goods_banner
+        WHERE 1=1
+        <if test="params.goodsId != null">
+            AND goods_id = #{params.goodsId}
+        </if>
+        ORDER BY sort ASC, create_time DESC
+    </select>
+
+    <!-- 批量修改轮播图排序 -->
+    <update id="updateSortBatch">
+        UPDATE goods_banner
+        SET sort = CASE id
+        <foreach collection="ids" item="id" index="index">
+            WHEN #{id} THEN #{sorts[${index}]}
+        </foreach>
+        END
+        WHERE id IN
+        <foreach collection="ids" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </update>
+
+    <delete id="deleteByGoodsId">
+        DELETE FROM goods_banner WHERE goods_id = #{goodsId}
+    </delete>
+
+    <select id="selectByGoodsId" resultType="com.jinzhu.pojo.GoodsBanner">
+        SELECT id, goods_id, img_url, sort, create_time
+        FROM goods_banner
+        WHERE goods_id = #{goodsId}
+        ORDER BY sort ASC
+    </select>
+
+</mapper>

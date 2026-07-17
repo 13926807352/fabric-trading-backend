@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.RoleMapper">
+    <!-- 通用查询列 -->
+    <sql id="Base_Column_List">
+        id, name, status, rule_ids as ruleIds, create_time as createTime, update_time as updateTime
+    </sql>
+
+    <!-- 分页查询角色列表 -->
+    <select id="selectRoleList" resultType="com.jinzhu.pojo.Role">
+        SELECT <include refid="Base_Column_List"/>
+        FROM role
+        ORDER BY create_time DESC
+        LIMIT #{page}, #{pageSize}
+    </select>
+
+    <!-- 新增角色 -->
+    <insert id="insertRole" parameterType="com.jinzhu.pojo.Role">
+        INSERT INTO role (name, status, rule_ids)
+        VALUES (#{name}, #{status}, #{ruleIds})
+    </insert>
+
+    <!-- 修改角色 -->
+    <update id="updateRole" parameterType="com.jinzhu.pojo.Role">
+        UPDATE role
+        SET name = #{name},
+        status = #{status},
+        rule_ids = #{ruleIds}
+        WHERE id = #{id}
+    </update>
+
+    <!-- 删除角色 -->
+    <delete id="deleteRoleById" parameterType="java.lang.Long">
+        DELETE FROM role WHERE id = #{id}
+    </delete>
+
+    <!-- 修改角色状态 -->
+    <update id="updateRoleStatus">
+        UPDATE role
+        SET status = #{status}
+        WHERE id = #{id}
+    </update>
+
+    <!-- 配置角色权限规则 -->
+    <update id="setRoleRules">
+        UPDATE role
+        SET rule_ids = #{ruleIds}
+        WHERE id = #{id}
+    </update>
+
+    <!-- 根据ID查询角色 -->
+    <select id="selectRoleById" parameterType="java.lang.Long" resultType="com.jinzhu.pojo.Role">
+        SELECT <include refid="Base_Column_List"/>
+        FROM role
+        WHERE id = #{id}
+    </select>
+</mapper>

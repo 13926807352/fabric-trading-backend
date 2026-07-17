@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.GoodsCommentMapper">
+
+    <!-- 通用查询列 -->
+    <sql id="Base_Column_List">
+        id, goods_id, user_id, content, score, status, review_content, create_time, update_time
+    </sql>
+
+    <!-- 分页查询商品评论 -->
+    <select id="selectCommentPage" resultType="com.jinzhu.pojo.GoodsComment">
+        SELECT
+        <include refid="Base_Column_List"/>
+        FROM goods_comment
+        <where>
+            <if test="comment.goodsId != null">
+                AND goods_id = #{comment.goodsId}
+            </if>
+            <if test="comment.status != null">
+                AND status = #{comment.status}
+            </if>
+            <if test="comment.userId != null">
+                AND user_id = #{comment.userId}
+            </if>
+        </where>
+        ORDER BY create_time DESC
+    </select>
+
+    <!-- 更新评论状态 -->
+    <update id="updateStatus">
+        UPDATE goods_comment
+        SET status = #{status}, update_time = NOW()
+        WHERE id = #{id}
+    </update>
+</mapper>

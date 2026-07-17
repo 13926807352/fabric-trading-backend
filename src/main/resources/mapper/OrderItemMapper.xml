@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.OrderItemMapper">
+
+    <select id="selectByOrderId" resultType="com.jinzhu.pojo.OrderItem">
+        SELECT
+            oi.id, oi.order_id, oi.goods_id, oi.skus_id,
+            oi.quantity, oi.price, oi.total_price,
+            oi.create_time, oi.update_time, oi.is_deleted
+        FROM tb_order_item oi
+        WHERE oi.order_id = #{orderId}
+          AND oi.is_deleted = 0
+        ORDER BY oi.create_time ASC
+    </select>
+
+</mapper>

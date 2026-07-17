@@ -1,0 +1,57 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /
+
+# 数据源配置：配置MySQL数据库连接信息
+# 包含数据库URL、用户名、密码和驱动类名等必要连接参数
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/disha?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: Root@123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  main:
+    allow-bean-definition-overriding: true
+  redis:
+    host: 127.0.0.1
+    port: 6379
+    password:
+    database: 0
+    timeout: 10000ms
+    lettuce:
+      pool:
+        max-active: 8
+        max-wait: -1ms
+        max-idle: 8
+        min-idle: 0
+  security:
+    user:
+      name: test
+      password: test
+  web:
+    resources:
+      static-locations: classpath:/static/
+
+mybatis:
+  type-aliases-package: com.jinzhu.pojo
+  mapper-locations: classpath:mapper/*.xml
+
+logging:
+  level:
+    com.jinzhu.dao: debug
+
+pagehelper:
+  helper-dialect: mysql
+  reasonable: true
+  support-methods-arguments: true
+  params: count=countSql
+
+jwt:
+  secret: your_very_long_secret_key_string_at_least_32_chars
+  expiration: 7200
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+

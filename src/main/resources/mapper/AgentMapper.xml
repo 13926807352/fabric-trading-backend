@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.AgentMapper">
+    <select id="getAgentList" resultType="com.jinzhu.pojo.Agent">
+        SELECT * FROM agent
+        <where>
+            <if test="query != null and query != ''">
+                AND user_id LIKE CONCAT('%', #{query}, '%')
+                OR agent_level = #{query}
+            </if>
+        </where>
+        ORDER BY create_time DESC
+    </select>
+</mapper>

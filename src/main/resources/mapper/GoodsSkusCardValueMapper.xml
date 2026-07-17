@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.GoodsSkusCardValueMapper">
+
+    <!-- 分页查询商品规格值 -->
+    <select id="selectGoodsSkusCardValuePage" resultType="com.jinzhu.pojo.GoodsSkusCardValue">
+        SELECT id, card_id, value, sort, create_time
+        FROM goods_skus_card_value
+        WHERE 1=1
+        <if test="params.cardId != null">
+            AND card_id = #{params.cardId}
+        </if>
+        <if test="params.value != null and params.value != ''">
+            AND value LIKE CONCAT('%', #{params.value}, '%')
+        </if>
+        ORDER BY sort ASC, create_time DESC
+    </select>
+
+    <!-- 批量修改规格值排序 -->
+    <update id="updateSortBatch">
+        UPDATE goods_skus_card_value
+        SET sort = CASE id
+        <foreach collection="ids" item="id" index="index">
+            WHEN #{id} THEN #{sorts[${index}]}
+        </foreach>
+        END
+        WHERE id IN
+        <foreach collection="ids" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </update>
+
+    <delete id="deleteByCardId">
+        DELETE FROM goods_skus_card_value WHERE card_id = #{cardId}
+    </delete>
+
+    <select id="selectByCardId" resultType="com.jinzhu.pojo.GoodsSkusCardValue">
+        SELECT id, card_id, value, sort, create_time
+        FROM goods_skus_card_value
+        WHERE card_id = #{cardId}
+        ORDER BY sort ASC
+    </select>
+
+    <select id="selectCardIdByValue" resultType="java.lang.Long">
+        SELECT card_id
+        FROM goods_skus_card_value
+        WHERE value = #{value}
+        LIMIT 1
+    </select>
+
+</mapper>

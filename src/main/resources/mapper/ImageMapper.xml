@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.ImageMapper">
+    <!-- 通用查询列 -->
+    <sql id="Base_Column_List">
+        id, class_id, name, url, size, file_type, create_time, update_time
+    </sql>
+
+    <!-- 按分类ID分页查询图片 -->
+    <select id="selectByClassId" resultType="com.jinzhu.pojo.Image">
+        SELECT
+        <include refid="Base_Column_List"/>
+        FROM image
+        WHERE class_id = #{classId}
+        ORDER BY create_time DESC
+    </select>
+
+    <!-- 批量删除图片（逻辑删除） -->
+    <update id="deleteBatchIds">
+        UPDATE image
+        SET update_time = NOW()
+        WHERE id IN
+        <foreach collection="ids" item="id" open="(" separator="," close=")">
+            #{id}
+        </foreach>
+    </update>
+</mapper>

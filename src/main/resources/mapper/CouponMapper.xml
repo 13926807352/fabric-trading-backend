@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.CouponMapper">
+    <!-- 通用查询列 -->
+    <sql id="Base_Column_List">
+        id, name, type, amount, min_order_amount, start_time, end_time, status, create_time, update_time
+    </sql>
+
+    <!-- 分页查询优惠券列表 -->
+    <select id="selectCouponList" resultType="com.jinzhu.pojo.Coupon">
+        SELECT <include refid="Base_Column_List"/>
+        FROM coupon
+        ORDER BY create_time DESC
+        LIMIT #{pageNum}, #{pageSize}
+    </select>
+
+    <!-- 新增优惠券 -->
+    <insert id="insertCoupon" parameterType="com.jinzhu.pojo.Coupon" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO coupon (
+        name, type, amount, min_order_amount, start_time, end_time, status
+        ) VALUES (
+        #{name}, #{type}, #{amount}, #{minOrderAmount}, #{startTime}, #{endTime}, #{status}
+        )
+    </insert>
+
+    <!-- 修改优惠券 -->
+    <update id="updateCoupon" parameterType="com.jinzhu.pojo.Coupon">
+        UPDATE coupon
+        SET
+        name = #{name},
+        type = #{type},
+        amount = #{amount},
+        min_order_amount = #{minOrderAmount},
+        start_time = #{startTime},
+        end_time = #{endTime},
+        status = #{status}
+        WHERE id = #{id}
+    </update>
+
+    <!-- 删除优惠券 -->
+    <delete id="deleteCoupon" parameterType="java.lang.Long">
+        DELETE FROM coupon WHERE id = #{id}
+    </delete>
+
+    <!-- 更新优惠券状态 -->
+    <update id="updateCouponStatus">
+        UPDATE coupon
+        SET status = #{status}
+        WHERE id = #{id}
+    </update>
+
+    <!-- 根据ID查询优惠券 -->
+    <select id="selectCouponById" parameterType="java.lang.Long" resultType="com.jinzhu.pojo.Coupon">
+        SELECT <include refid="Base_Column_List"/>
+        FROM coupon
+        WHERE id = #{id}
+    </select>
+</mapper>

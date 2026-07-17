@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.Statistics1Mapper">
+    <select id="selectLatestStatistics1" resultType="com.jinzhu.pojo.Statistics1">
+        SELECT
+            (SELECT COUNT(*) FROM sys_goods) AS totalGoods,
+            (SELECT COUNT(*) FROM sys_order) AS totalOrder,
+            (SELECT COUNT(*) FROM sys_user) AS totalUser,
+            COALESCE((SELECT SUM(total_amount) FROM sys_order WHERE status IN (1, 2, 3)), 0) AS totalSales,
+            (SELECT COUNT(*) FROM sys_order WHERE DATE(create_time) = CURDATE()) AS todayOrder,
+            (SELECT COUNT(*) FROM sys_user WHERE DATE(create_time) = CURDATE()) AS todayUser,
+            (SELECT COUNT(*) FROM sys_goods WHERE DATE(create_time) = CURDATE()) AS todayGoods,
+            COALESCE((SELECT SUM(total_amount) FROM sys_order WHERE DATE(create_time) = CURDATE() AND status IN (1, 2, 3)), 0) AS todaySales
+    </select>
+</mapper>
+

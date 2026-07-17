@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.jinzhu.dao.UserBillMapper">
+    <select id="getAgentOrderList" resultType="com.jinzhu.pojo.UserBill">
+        SELECT * FROM user_bill
+        <where>
+            <if test="query != null and query != ''">
+                AND agent_id LIKE CONCAT('%', #{query}, '%')
+                OR order_id LIKE CONCAT('%', #{query}, '%')
+                OR level = #{query}
+            </if>
+        </where>
+        ORDER BY create_time DESC
+    </select>
+</mapper>
